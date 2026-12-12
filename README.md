@@ -2,6 +2,10 @@
 
 A Python client for querying festival editions and turning published lineups into pandas tables. This is an Option A project for QMSS G5072.
 
+Documentation: [Read the Docs](https://festivalbeats-zl3785.readthedocs.io/en/latest/).
+
+Package: [TestPyPI](https://test.pypi.org/project/festivalbeats-zl3785/0.1.0/). Source: [GitHub](https://github.com/zhenyuanliujenny/festivalbeats-zl3785).
+
 ## Installation
 
 Requires Python 3.12 or newer. Install from TestPyPI:
