@@ -1,0 +1,29 @@
+[project]
+name = "festivalbeats-zl3785"
+version = "0.1.0"
+description = "A Python client for Festivalbeats festival editions and lineups"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Zhenyuan Liu", email = "331402080+zhenyuanliujenny@users.noreply.github.com" }]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.1",
+    "pytest>=9.2.0",
+    "responses>=0.26.3",
+    "sphinx>=9.1.1",
+    "sphinx-rtd-theme>=3.1.0",
+]
